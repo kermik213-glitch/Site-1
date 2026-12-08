@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Торговый терминал — Сибстрин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker__item up">AAPL <span>$228.45 (+1.42%)</span></div>
+            <div class="ticker__item down">TSLA <span>$241.10 (-0.85%)</span></div>
+            <div class="ticker__item up">NVDA <span>$138.90 (+3.15%)</span></div>
+            <div class="ticker__item up">MSFT <span>$430.20 (+0.64%)</span></div>
+            <div class="ticker__item down">AMZN <span>$192.50 (-0.32%)</span></div>
+            <div class="ticker__item up">BTC/USD <span>$96,400 (+4.10%)</span></div>
+            <div class="ticker__item up">AAPL <span>$228.45 (+1.42%)</span></div>
+            <div class="ticker__item down">TSLA <span>$241.10 (-0.85%)</span></div>
+            <div class="ticker__item up">NVDA <span>$138.90 (+3.15%)</span></div>
+            <div class="ticker__item up">MSFT <span>$430.20 (+0.64%)</span></div>
+            <div class="ticker__item down">AMZN <span>$192.50 (-0.32%)</span></div>
+            <div class="ticker__item up">BTC/USD <span>$96,400 (+4.10%)</span></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">Сиб<span>стрин</span></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Индексы</a></li>
+                    <li><a href="terminal.html" class="nav__link active">Терминал</a></li>
+                    <li><a href="markets.html" class="nav__link">Рынки</a></li>
+                    <li><a href="analytics.html" class="nav__link">Аналитика</a></li>
+                </ul>
+            </nav>
+            <div class="market-status">
+                <span class="status-dot"></span>
+                <span>Поток котировок: LIVE</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <input type="radio" name="asset-switch" id="asset-aapl" class="asset-radio">
+        <input type="radio" name="asset-switch" id="asset-nvda" class="asset-radio" checked>
+        <input type="radio" name="asset-switch" id="asset-tsla" class="asset-radio">
+        <input type="radio" name="asset-switch" id="asset-msft" class="asset-radio">
+
+        <section id="terminal" class="section">
+            <div class="terminal-topbar">
+                <div>
+                    <h1 class="section__title title-aapl">Торговый терминал: AAPL / USD</h1>
+                    <h1 class="section__title title-nvda">Торговый терминал: NVDA / USD</h1>
+                    <h1 class="section__title title-tsla">Торговый терминал: TSLA / USD</h1>
+                    <h1 class="section__title title-msft">Торговый терминал: MSFT / USD</h1>
+                </div>
+                <div class="asset-tabs">
+                    <label for="asset-aapl" class="asset-tab">AAPL</label>
+                    <label for="asset-nvda" class="asset-tab">NVDA</label>
+                    <label for="asset-tsla" class="asset-tab">TSLA</label>
+                    <label for="asset-msft" class="asset-tab">MSFT</label>
+                </div>
+            </div>
+
+            <div class="terminal-grid view-aapl">
+                <div class="panel chart-panel">
+                    <div class="panel__header">
+                        <div class="ticker-info">
+                            <span class="ticker-name">Apple Inc. (AAPL)</span>
+                            <span class="ticker-price up">$228.45</span>
+                        </div>
+                        <div class="timeframes">
+                            <span class="tf-btn">15М</span><span class="tf-btn active">1Ч</span><span class="tf-btn">4Ч</span><span class="tf-btn">1Д</span>
+                        </div>
+                    </div>
+                    <div class="chart-wrapper">
+                        <div class="candlestick-canvas">
+                            <div class="candle up" style="--h: 24%; --b: 12%;"></div>
+                            <div class="candle down" style="--h: 18%; --b: 20%;"></div>
+                            <div class="candle up" style="--h: 34%; --b: 18%;"></div>
+                            <div class="candle up" style="--h: 40%; --b: 28%;"></div>
+                            <div class="candle down" style="--h: 20%; --b: 36%;"></div>
+                            <div class="candle up" style="--h: 45%; --b: 32%;"></div>
+                            <div class="candle up" style="--h: 50%; --b: 40%;"></div>
+                            <div class="candle up" style="--h: 54%; --b: 44%;"></div>
+                        </div>
+                        <div class="price-scale">
+                            <span>230.20</span><span>229.30</span><span class="current-mark">228.45</span><span>227.50</span><span>226.80</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel orderbook-panel">
+                    <div class="panel__header"><h3>Биржевой стакан</h3></div>
+                    <div class="orderbook">
+                        <div class="orderbook__head"><span>Цена ($)</span><span>Объем</span><span>Всего</span></div>
+                        <div class="orderbook__row ask" style="--depth: 75%;"><span>228.60</span><span>980</span><span>224.0K</span></div>
+                        <div class="orderbook__row ask" style="--depth: 50%;"><span>228.55</span><span>640</span><span>146.2K</span></div>
+                        <div class="orderbook__row ask" style="--depth: 32%;"><span>228.50</span><span>410</span><span>93.6K</span></div>
+                        <div class="orderbook__spread">Спред: $0.05 (0.02%)</div>
+                        <div class="orderbook__row bid" style="--depth: 68%;"><span>228.45</span><span>1,150</span><span>262.7K</span></div>
+                        <div class="orderbook__row bid" style="--depth: 90%;"><span>228.40</span><span>1,520</span><span>347.1K</span></div>
+                        <div class="orderbook__row bid" style="--depth: 48%;"><span>228.35</span><span>820</span><span>187.2K</span></div>
+                    </div>
+                </div>
+                <div class="panel order-panel">
+                    <div class="panel__header"><h3>Выставить ордер</h3></div>
+                    <form class="trade-form">
+                        <div class="form-group">
+                            <label>Цена исполнения ($)</label>
+                            <input type="number" step="0.01" value="228.45">
+                        </div>
+                        <div class="form-group">
+                            <label>Количество (лотов)</label>
+                            <input type="number" value="10">
+                        </div>
+                        <div class="form-summary">
+                            <span>Комиссия биржи (0.02%):</span>
+                            <strong>$0.46</strong>
+                        </div>
+                        <div class="form-actions">
+                            <a href="#order-buy" class="btn btn--buy">Купить AAPL</a>
+                            <a href="#order-sell" class="btn btn--sell">Продать AAPL</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="terminal-grid view-nvda">
+                <div class="panel chart-panel">
+                    <div class="panel__header">
+                        <div class="ticker-info">
+                            <span class="ticker-name">NVIDIA Corp. (NVDA)</span>
+                            <span class="ticker-price up">$138.90</span>
+                        </div>
+                        <div class="timeframes">
+                            <span class="tf-btn">15М</span><span class="tf-btn active">1Ч</span><span class="tf-btn">4Ч</span><span class="tf-btn">1Д</span>
+                        </div>
+                    </div>
+                    <div class="chart-wrapper">
+                        <div class="candlestick-canvas">
+                            <div class="candle up" style="--h: 20%; --b: 10%;"></div>
+                            <div class="candle up" style="--h: 28%; --b: 22%;"></div>
+                            <div class="candle down" style="--h: 15%; --b: 30%;"></div>
+                            <div class="candle up" style="--h: 38%; --b: 26%;"></div>
+                            <div class="candle up" style="--h: 46%; --b: 38%;"></div>
+                            <div class="candle down" style="--h: 16%; --b: 52%;"></div>
+                            <div class="candle up" style="--h: 52%; --b: 48%;"></div>
+                            <div class="candle up" style="--h: 60%; --b: 56%;"></div>
+                        </div>
+                        <div class="price-scale">
+                            <span>140.50</span><span>139.80</span><span class="current-mark">138.90</span><span>138.10</span><span>137.40</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel orderbook-panel">
+                    <div class="panel__header"><h3>Биржевой стакан</h3></div>
+                    <div class="orderbook">
+                        <div class="orderbook__head"><span>Цена ($)</span><span>Объем</span><span>Всего</span></div>
+                        <div class="orderbook__row ask" style="--depth: 82%;"><span>139.05</span><span>1,420</span><span>197.4K</span></div>
+                        <div class="orderbook__row ask" style="--depth: 54%;"><span>139.00</span><span>850</span><span>118.1K</span></div>
+                         <div class="orderbook__row ask" style="--depth: 35%;"><span>138.95</span><span>510</span><span>70.8K</span></div>
+                        <div class="orderbook__spread">Спред: $0.05 (0.03%)</div>
+                        <div class="orderbook__row bid" style="--depth: 65%;"><span>138.90</span><span>1,120</span><span>155.5K</span></div>
+                        <div class="orderbook__row bid" style="--depth: 92%;"><span>138.85</span><span>1,890</span><span>262.4K</span></div>
+                        <div class="orderbook__row bid" style="--depth: 50%;"><span>138.80</span><span>940</span><span>130.4K</span></div>
+                    </div>
+                </div>
+                <div class="panel order-panel">
+                    <div class="panel__header"><h3>Выставить ордер</h3></div>
+                    <form class="trade-form">
+                        <div class="form-group">
+                            <label>Цена исполнения ($)</label>
+                            <input type="number" step="0.01" value="138.90">
+                        </div>
+                        <div class="form-group">
+                            <label>Количество (лотов)</label>
+                            <input type="number" value="10">
+                        </div>
+                        <div class="form-summary">
+                            <span>Комиссия биржи (0.02%):</span>
+                            <strong>$0.28</strong>
+                        </div>
+                        <div class="form-actions">
+                            <a href="#order-buy" class="btn btn--buy">Купить NVDA</a>
+                            <a href="#order-sell" class="btn btn--sell">Продать NVDA</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+
+            <div class="terminal-grid view-tsla">
+                <div class="panel chart-panel">
+                    <div class="panel__header">
+                        <div class="ticker-info">
+                            <span class="ticker-name">Tesla Inc. (TSLA)</span>
+                            <span class="ticker-price down">$241.10</span>
+                        </div>
+                        <div class="timeframes">
+                            <span class="tf-btn">15М</span><span class="tf-btn active">1Ч</span><span class="tf-btn">4Ч</span><span class="tf-btn">1Д</span>
+                        </div>
+                    </div>
+                    <div class="chart-wrapper">
+                        <div class="candlestick-canvas">
+                            <div class="candle up" style="--h: 22%; --b: 48%;"></div>
+                            <div class="candle down" style="--h: 30%; --b: 38%;"></div>
+                            <div class="candle down" style="--h: 25%; --b: 30%;"></div>
+                            <div class="candle up" style="--h: 18%; --b: 32%;"></div>
+                            <div class="candle down" style="--h: 35%; --b: 20%;"></div>
+                            <div class="candle up" style="--h: 20%; --b: 22%;"></div>
+                            <div class="candle down" style="--h: 28%; --b: 14%;"></div>
+                            <div class="candle down" style="--h: 24%; --b: 10%;"></div>
+                        </div>
+                        <div class="price-scale">
+                            <span>244.00</span><span>242.50</span><span class="current-mark current-mark--down">241.10</span><span>239.80</span><span>238.50</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel orderbook-panel">
+                    <div class="panel__header"><h3>Биржевой стакан</h3></div>
+                    <div class="orderbook">
+                        <div class="orderbook__head"><span>Цена ($)</span><span>Объем</span><span>Всего</span></div>
+                        <div class="orderbook__row ask" style="--depth: 88%;"><span>241.40</span><span>1,640</span><span>395.8K</span></div>
+                        <div class="orderbook__row ask" style="--depth: 60%;"><span>241.30</span><span>1,120</span><span>270.2K</span></div>
+                        <div class="orderbook__row ask" style="--depth: 38%;"><span>241.20</span><span>680</span><span>164.0K</span></div>
+                        <div class="orderbook__spread">Спред: $0.10 (0.04%)</div>
+                        <div class="orderbook__row bid" style="--depth: 52%;"><span>241.10</span><span>920</span><span>221.8K</span></div>
+                        <div class="orderbook__row bid" style="--depth: 80%;"><span>241.00</span><span>1,410</span><span>339.8K</span></div>
+                        <div class="orderbook__row bid" style="--depth: 45%;"><span>240.90</span><span>790</span><span>190.3K</span></div>
+                    </div>
+                </div>
+                <div class="panel order-panel">
+                    <div class="panel__header"><h3>Выставить ордер</h3></div>
+                    <form class="trade-form">
+                        <div class="form-group">
+                            <label>Цена исполнения ($)</label>
+                            <input type="number" step="0.01" value="241.10">
+                        </div>
+                        <div class="form-group">
+                            <label>Количество (лотов)</label>
+                            <input type="number" value="10">
+                        </div>
+                        <div class="form-summary">
+                            <span>Комиссия биржи (0.02%):</span>
+                            <strong>$0.48</strong>
+                        </div>
+                        <div class="form-actions">
+                            <a href="#order-buy" class="btn btn--buy">Купить TSLA</a>
+                            <a href="#order-sell" class="btn btn--sell">Продать TSLA</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="terminal-grid view-msft">
+                <div class="panel chart-panel">
+                    <div class="panel__header">
+                        <div class="ticker-info">
+                            <span class="ticker-name">Microsoft Corp. (MSFT)</span>
+                            <span class="ticker-price up">$430.20</span>
+                        </div>
+                        <div class="timeframes">
+                            <span class="tf-btn">15М</span><span class="tf-btn active">1Ч</span><span class="tf-btn">4Ч</span><span class="tf-btn">1Д</span>
+                        </div>
+                    </div>
+                    <div class="chart-wrapper">
+                        <div class="candlestick-canvas">
+                            <div class="candle up" style="--h: 18%; --b: 15%;"></div>
+                            <div class="candle up" style="--h: 24%; --b: 20%;"></div>
+                            <div class="candle down" style="--h: 14%; --b: 28%;"></div>
+                            <div class="candle up" style="--h: 30%; --b: 26%;"></div>
+                            <div class="candle up" style="--h: 26%; --b: 36%;"></div>
+                            <div class="candle down" style="--h: 16%; --b: 42%;"></div>
+                            <div class="candle up" style="--h: 34%; --b: 40%;"></div>
+                            <div class="candle up" style="--h: 38%; --b: 48%;"></div>
+                        </div>
+                        <div class="price-scale">
+                            <span>433.00</span><span>431.60</span><span class="current-mark">430.20</span><span>428.90</span><span>427.50</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel orderbook-panel">
+                    <div class="panel__header"><h3>Биржевой стакан</h3></div>
+                    <div class="orderbook">
+                        <div class="orderbook__head"><span>Цена ($)</span><span>Объем</span><span>Всего</span></div>
+                        <div class="orderbook__row ask" style="--depth: 72%;"><span>430.50</span><span>740</span><span>318.5K</span></div>
+                        <div class="orderbook__row ask" style="--depth: 48%;"><span>430.40</span><span>490</span><span>210.8K</span></div>
+                        <div class="orderbook__row ask" style="--depth: 30%;"><span>430.30</span><span>310</span><span>133.3K</span></div>
+                        <div class="orderbook__spread">Спред: $0.10 (0.02%)</div>
+                        <div class="orderbook__row bid" style="--depth: 62%;"><span>430.20</span><span>620</span><span>266.7K</span></div>
+                        <div class="orderbook__row bid" style="--depth: 90%;"><span>430.10</span><span>950</span><span>408.5K</span></div>
+                        <div class="orderbook__row bid" style="--depth: 54%;"><span>430.00</span><span>540</span><span>232.2K</span></div>
+                    </div>
+                </div>
+                <div class="panel order-panel">
+                    <div class="panel__header"><h3>Выставить ордер</h3></div>
+                    <form class="trade-form">
+                        <div class="form-group">
+                            <label>Цена исполнения ($)</label>
+                            <input type="number" step="0.01" value="430.20">
+                        </div>
+                        <div class="form-group">
+                            <label>Количество (лотов)</label>
+                            <input type="number" value="10">
+                        </div>
+                        <div class="form-summary">
+                            <span>Комиссия биржи (0.02%):</span>
+                            <strong>$0.86</strong>
+                        </div>
+                        <div class="form-actions">
+                            <a href="#order-buy" class="btn btn--buy">Купить MSFT</a>
+                             <a href="#order-sell" class="btn btn--sell">Продать MSFT</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="order-buy" class="toast toast--buy">
+        <div class="toast__content">
+            <strong>Ордер на покупку исполнен</strong>
+            <span>Куплено 10 лотов по рыночной цене</span>
+        </div>
+        <a href="#" class="toast__close" title="Закрыть">✕</a>
+    </div>
+
+    <div id="order-sell" class="toast toast--sell">
+        <div class="toast__content">
+            <strong>Ордер на продажу исполнен</strong>
+            <span>Продано 10 лотов по рыночной цене</span>
+        </div>
+        <a href="#" class="toast__close" title="Закрыть">✕</a>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2026 Сибстрин. Все права защищены. Котировки носят демонстрационный характер.</p>
+            <div class="footer__links">
+                <a href="#">Регламент торгов</a>
+                <a href="#">Тарифы и комиссии</a>
+                <a href="#">API документация</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

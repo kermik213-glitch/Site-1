@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сибстрин — Фондовая биржа и торговый терминал</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker__item up">AAPL <span>$228.45 (+1.42%)</span></div>
+            <div class="ticker__item down">TSLA <span>$241.10 (-0.85%)</span></div>
+            <div class="ticker__item up">NVDA <span>$138.90 (+3.15%)</span></div>
+            <div class="ticker__item up">MSFT <span>$430.20 (+0.64%)</span></div>
+            <div class="ticker__item down">AMZN <span>$192.50 (-0.32%)</span></div>
+            <div class="ticker__item up">BTC/USD <span>$96,400 (+4.10%)</span></div>
+            <div class="ticker__item up">AAPL <span>$228.45 (+1.42%)</span></div>
+            <div class="ticker__item down">TSLA <span>$241.10 (-0.85%)</span></div>
+            <div class="ticker__item up">NVDA <span>$138.90 (+3.15%)</span></div>
+            <div class="ticker__item up">MSFT <span>$430.20 (+0.64%)</span></div>
+            <div class="ticker__item down">AMZN <span>$192.50 (-0.32%)</span></div>
+            <div class="ticker__item up">BTC/USD <span>$96,400 (+4.10%)</span></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">Сиб<span>стрин</span></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link active">Индексы</a></li>
+                    <li><a href="terminal.html" class="nav__link">Терминал</a></li>
+                    <li><a href="markets.html" class="nav__link">Рынки</a></li>
+                    <li><a href="analytics.html" class="nav__link">Аналитика</a></li>
+                </ul>
+            </nav>
+            <div class="market-status">
+                <span class="status-dot"></span>
+                <span>Поток котировок: LIVE</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero__content">
+                <div class="badge">Торги открыты • Ликвидность 24/7</div>
+                <h1 class="hero__title">Институциональный доступ к мировым рынкам</h1>
+                <p class="hero__subtitle">Мгновенное исполнение ордеров, прямая ликвидность и глубокая аналитика акций, облигаций и ETF в одном окне.</p>
+                <div class="hero__cta">
+                    <a href="terminal.html" class="btn btn--primary btn--lg">Перейти к торгам</a>
+                    <a href="markets.html" class="btn btn--outline btn--lg">Обзор котировок</a>
+                </div>
+            </div>
+            <div class="hero__stats">
+                <div class="stat-card">
+                    <span class="stat-card__label">Объем торгов (24ч)</span>
+                    <strong class="stat-card__value">$48.92B</strong>
+                    <span class="stat-card__trend up">+12.4%</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-card__label">Активных тикеров</span>
+                    <strong class="stat-card__value">4,280+</strong>
+                    <span class="stat-card__trend">NYSE / NASDAQ / MOEX</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-card__label">Задержка ядра</span>
+                    <strong class="stat-card__value">&lt; 1.2 мс</strong>
+                    <span class="stat-card__trend up">Прямой доступ (DMA)</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="indices" class="section">
+            <h2 class="section__title">Ключевые индексы</h2>
+            <div class="indices-grid">
+                <article class="index-card">
+                    <div class="index-card__header">
+                        <h3>S&amp;P 500</h3>
+                        <span class="tag up">+1.18%</span>
+                    </div>
+                    <div class="index-card__price">5,984.12</div>
+                    <div class="index-card__chart chart-up"></div>
+                </article>
+                <article class="index-card">
+                    <div class="index-card__header">
+                        <h3>NASDAQ 100</h3>
+                        <span class="tag up">+1.84%</span>
+                    </div>
+                    <div class="index-card__price">21,115.40</div>
+                    <div class="index-card__chart chart-up"></div>
+                </article>
+                <article class="index-card">
+                    <div class="index-card__header">
+                        <h3>DOW JONES</h3>
+                        <span class="tag down">-0.24%</span>
+                    </div>
+                    <div class="index-card__price">44,290.05</div>
+                    <div class="index-card__chart chart-down"></div>
+                </article>
+                <article class="index-card">
+                    <div class="index-card__header">
+                        <h3>IMOEX</h3>
+                        <span class="tag up">+0.92%</span>
+                    </div>
+                    <div class="index-card__price">2,845.60</div>
+                    <div class="index-card__chart chart-up"></div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2026 Сибстрин. Все права защищены. Котировки носят демонстрационный характер.</p>
+            <div class="footer__links">
+                <a href="#">Регламент торгов</a>
+                <a href="#">Тарифы и комиссии</a>
+                <a href="#">API документация</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рынки — Сибстрин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker__item up">AAPL <span>$228.45 (+1.42%)</span></div>
+            <div class="ticker__item down">TSLA <span>$241.10 (-0.85%)</span></div>
+            <div class="ticker__item up">NVDA <span>$138.90 (+3.15%)</span></div>
+            <div class="ticker__item up">MSFT <span>$430.20 (+0.64%)</span></div>
+            <div class="ticker__item down">AMZN <span>$192.50 (-0.32%)</span></div>
+            <div class="ticker__item up">BTC/USD <span>$96,400 (+4.10%)</span></div>
+            <div class="ticker__item up">AAPL <span>$228.45 (+1.42%)</span></div>
+            <div class="ticker__item down">TSLA <span>$241.10 (-0.85%)</span></div>
+            <div class="ticker__item up">NVDA <span>$138.90 (+3.15%)</span></div>
+            <div class="ticker__item up">MSFT <span>$430.20 (+0.64%)</span></div>
+            <div class="ticker__item down">AMZN <span>$192.50 (-0.32%)</span></div>
+            <div class="ticker__item up">BTC/USD <span>$96,400 (+4.10%)</span></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">Сиб<span>стрин</span></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Индексы</a></li>
+                    <li><a href="terminal.html" class="nav__link">Терминал</a></li>
+                    <li><a href="markets.html" class="nav__link active">Рынки</a></li>
+                    <li><a href="analytics.html" class="nav__link">Аналитика</a></li>
+                </ul>
+            </nav>
+            <div class="market-status">
+                <span class="status-dot"></span>
+                <span>Поток котировок: LIVE</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="markets" class="section">
+            <h1 class="section__title">Лидеры торгов</h1>
+            <div class="table-responsive">
+                <table class="market-table">
+                    <thead>
+                        <tr>
+                            <th>Тикер / Компания</th>
+                            <th>Последняя цена</th>
+                            <th>Изм. (24ч)</th>
+                            <th>Объем (24ч)</th>
+                            <th>Капитализация</th>
+                            <th>Действие</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>AAPL</strong> <span class="muted">Apple Inc.</span></td>
+                            <td>$228.45</td>
+                            <td class="up">+1.42%</td>
+                            <td>$54.2M</td>
+                            <td>$3.45T</td>
+                            <td><a href="terminal.html" class="table-link">Торговать</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>NVDA</strong> <span class="muted">NVIDIA Corp.</span></td>
+                            <td>$138.90</td>
+                            <td class="up">+3.15%</td>
+                            <td>$98.7M</td>
+                            <td>$3.38T</td>
+                            <td><a href="terminal.html" class="table-link">Торговать</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>TSLA</strong> <span class="muted">Tesla Inc.</span></td>
+                            <td>$241.10</td>
+                            <td class="down">-0.85%</td>
+                            <td>$71.0M</td>
+                            <td>$768.4B</td>
+                            <td><a href="terminal.html" class="table-link">Торговать</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>MSFT</strong> <span class="muted">Microsoft Corp.</span></td>
+                            <td>$430.20</td>
+                            <td class="up">+0.64%</td>
+                            <td>$38.9M</td>
+                            <td>$3.19T</td>
+                            <td><a href="terminal.html" class="table-link">Торговать</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© 2026 Сибстрин. Все права защищены. Котировки носят демонстрационный характер.</p>
+            <div class="footer__links">
+                <a href="#">Регламент торгов</a>
+                <a href="#">Тарифы и комиссии</a>
+                <a href="#">API документация</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
